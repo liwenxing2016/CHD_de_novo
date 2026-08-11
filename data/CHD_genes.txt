@@ -1,0 +1,335 @@
+Gene_name	Known_CHD	Known_NDD
+ABCC9	Yes	Yes
+ABCD3	Yes	
+ACTB	Yes	Yes
+ACTC1	Yes	
+ACVR2B	Yes	
+ADAMTS10	Yes	
+ADNP	Yes	Yes
+AHNAK	Yes	
+ANKRD11	Yes	Yes
+ARHGAP31	Yes	
+ARID1A	Yes	Yes
+ARID1B	Yes	Yes
+ARL13B	Yes	
+ARL6	Yes	
+ASXL1	Yes	Yes
+ATIC	Yes	
+B3GALT6	Yes	
+B3GAT3	Yes	
+B3GLCT	Yes	
+BBS1	Yes	
+BBS10	Yes	
+BBS12	Yes	
+BBS2	Yes	
+BBS4	Yes	
+BBS5	Yes	
+BBS7	Yes	
+BBS9	Yes	
+BCOR	Yes	
+BRAF	Yes	Yes
+CACNA1A	Yes	Yes
+CACNA1C	Yes	Yes
+CAD	Yes	
+CBL	Yes	Yes
+CCDC103	Yes	
+CCDC154	Yes	
+CCDC39	Yes	
+CCDC40	Yes	
+CD96	Yes	Yes
+CDK13	Yes	Yes
+CDKN1C	Yes	Yes
+CEP290	Yes	
+CEP41	Yes	
+CEP57	Yes	
+CFAP410	Yes	
+CFC1	Yes	
+CHD4	Yes	Yes
+CHD7	Yes	Yes
+CHST3	Yes	
+CITED2	Yes	
+CLUH	Yes	
+COL1A1	Yes	
+COL1A2	Yes	
+COL2A1	Yes	Yes
+COL3A1	Yes	
+COL5A1	Yes	
+COL5A2	Yes	
+COX7B	Yes	
+CPLANE1	Yes	
+CREBBP	Yes	Yes
+CRELD1	Yes	
+CTNNB1	Yes	Yes
+CUL3	Yes	Yes
+DDX11	Yes	
+DDX3X	Yes	Yes
+DGCR2	Yes	
+DHCR7	Yes	
+DLL4	Yes	Yes
+DNAAF1	Yes	
+DNAAF2	Yes	
+DNAAF3	Yes	
+DNAAF4	Yes	
+DNAH11	Yes	
+DNAH5	Yes	
+DNAI1	Yes	
+DNAI2	Yes	
+DNAL1	Yes	
+DOCK6	Yes	
+DTNA	Yes	
+DYNC2H1	Yes	
+DYNC2I1	Yes	
+ECE1	Yes	
+EFTUD2	Yes	Yes
+EHMT1	Yes	Yes
+ELN	Yes	
+EOGT	Yes	
+EP300	Yes	Yes
+ESCO2	Yes	
+ETS1	Yes	
+EVC	Yes	
+EVC2	Yes	
+FBN1	Yes	Yes
+FBN2	Yes	Yes
+FGF8	Yes	
+FGFR1	Yes	Yes
+FIG4	Yes	
+FKTN	Yes	
+FLNA	Yes	Yes
+FLT4	Yes	
+FMR1	Yes	Yes
+FOXC1	Yes	
+FOXC2	Yes	
+FOXF1	Yes	
+FRYL	Yes	
+FTO	Yes	
+G6PC3	Yes	
+GANAB	Yes	
+GATA4	Yes	
+GATA5	Yes	
+GATA6	Yes	
+GDF1	Yes	
+GJA1	Yes	
+GLI3	Yes	Yes
+GPBAR1	Yes	
+GPC3	Yes	
+GPC6	Yes	
+H1-8	Yes	
+HAND1	Yes	
+HAND2	Yes	
+HCCS	Yes	
+HDAC7	Yes	
+HOXA1	Yes	
+HRAS	Yes	Yes
+IFT122	Yes	
+IFT140	Yes	
+IFT80	Yes	
+INVS	Yes	
+IRX5	Yes	
+ISL1	Yes	
+ITSN2	Yes	
+JAG1	Yes	Yes
+KANSL1	Yes	Yes
+KAT6A	Yes	Yes
+KAT6B	Yes	Yes
+KDM5B	Yes	Yes
+KDM6A	Yes	Yes
+KDR	Yes	
+KIF7	Yes	
+KLF13	Yes	
+KLF2	Yes	
+KMT2A	Yes	Yes
+KMT2D	Yes	Yes
+KRAS	Yes	Yes
+KRT13	Yes	
+LBR	Yes	
+LEFTY2	Yes	
+LHX2	Yes	Yes
+LRP2	Yes	Yes
+LTBP4	Yes	
+LZTR1	Yes	Yes
+MAP2K1	Yes	Yes
+MAP2K2	Yes	Yes
+MED12	Yes	Yes
+MED13L	Yes	Yes
+MEGF8	Yes	
+MEIS2	Yes	Yes
+MESP1	Yes	
+MGP	Yes	
+MID1	Yes	Yes
+MKKS	Yes	
+MKS1	Yes	
+MYBPC3	Yes	
+MYH6	Yes	
+MYH7	Yes	
+MYRF	Yes	Yes
+NAA15	Yes	Yes
+NEK1	Yes	
+NEK8	Yes	
+NF1	Yes	Yes
+NFATC1	Yes	
+NGFR	Yes	
+NIPBL	Yes	Yes
+NKX2-5	Yes	
+NKX2-6	Yes	
+NME8	Yes	
+NODAL	Yes	
+NOTCH1	Yes	Yes
+NOTCH2	Yes	Yes
+NPHP3	Yes	
+NPHP4	Yes	
+NR2F2	Yes	
+NR6A1	Yes	
+NRAS	Yes	Yes
+NSD1	Yes	Yes
+NSDHL	Yes	
+ODAD1	Yes	
+ODAD2	Yes	
+ODAD3	Yes	
+OFD1	Yes	Yes
+PBX1	Yes	Yes
+PCBP3	Yes	
+PEX1	Yes	
+PEX13	Yes	
+PHGDH	Yes	
+PITX2	Yes	
+PKD1	Yes	
+PKD1L1	Yes	
+PKD2	Yes	
+PLD1	Yes	
+PLOD1	Yes	
+POGZ	Yes	Yes
+PPL	Yes	
+PPP1R12A	Yes	Yes
+PQBP1	Yes	Yes
+PTEN	Yes	Yes
+PTPN11	Yes	Yes
+RAB23	Yes	
+RABGAP1L	Yes	
+RAD21	Yes	Yes
+RAF1	Yes	Yes
+RAI1	Yes	Yes
+RBFOX2	Yes	
+RBM10	Yes	Yes
+RBM8A	Yes	
+RECQL4	Yes	
+RIT1	Yes	Yes
+RNU4ATAC	Yes	
+ROBO4	Yes	
+ROR2	Yes	Yes
+RPGRIP1L	Yes	
+RPL11	Yes	Yes
+RPL35A	Yes	
+RPL5	Yes	
+RPS10	Yes	
+RPS17	Yes	
+RPS19	Yes	
+RPS24	Yes	
+RPS26	Yes	
+RPS7	Yes	
+RSPH4A	Yes	
+RSPH9	Yes	
+SALL1	Yes	
+SAMD11	Yes	
+SEMA3E	Yes	
+SETBP1	Yes	Yes
+SF3B4	Yes	Yes
+SH3PXD2B	Yes	
+SHH	Yes	Yes
+SHOC2	Yes	Yes
+SKI	Yes	Yes
+SLCO1B3	Yes	
+SMAD2	Yes	
+SMAD3	Yes	
+SMAD4	Yes	Yes
+SMAD6	Yes	Yes
+SMARCA4	Yes	Yes
+SMARCB1	Yes	Yes
+SMARCC1	Yes	
+SMARCE1	Yes	Yes
+SMC3	Yes	Yes
+SMS	Yes	Yes
+SON	Yes	Yes
+SOS1	Yes	Yes
+SOS2	Yes	Yes
+SOX2	Yes	Yes
+SOX9	Yes	Yes
+STAMBP	Yes	
+STRA6	Yes	
+SVEP1	Yes	Yes
+TAB2	Yes	Yes
+TBX1	Yes	Yes
+TBX18	Yes	Yes
+TBX20	Yes	
+TBX3	Yes	Yes
+TBX5	Yes	
+TCOF1	Yes	
+TFAP2B	Yes	Yes
+TGFBR1	Yes	
+TGFBR2	Yes	
+TLL1	Yes	
+TRIM32	Yes	
+TSC1	Yes	Yes
+TSC2	Yes	Yes
+TTC21B	Yes	
+TTC8	Yes	
+TWIST1	Yes	Yes
+U2SURP	Yes	
+UBR1	Yes	Yes
+WDR19	Yes	
+WDR35	Yes	
+ZEB2	Yes	Yes
+ZFPM2	Yes	
+ZIC3	Yes	
+BAP1		Yes
+CDC42		Yes
+CDH2		Yes
+CDKL2		
+COL4A1		Yes
+CPED1		
+CTNNA1		
+DARS1		
+DNMT3A		Yes
+DYRK1A		Yes
+FBXO11		Yes
+FOXP1		Yes
+GNAI2		
+GNB1		Yes
+HDAC8		Yes
+HERC5		
+HNRNPK		Yes
+KSR1		
+MAP2K7		
+MAP3K7		Yes
+MECOM		
+MECP2		Yes
+MEIS1		
+MN1		Yes
+MRAS		
+MSH2		
+NAA10		Yes
+PFKP		
+PHF6		Yes
+PIK3CA		Yes
+PRG4		
+PSMC5		Yes
+PUF60		Yes
+QRICH1		Yes
+RAC1		Yes
+RHOA		
+RRAS2		Yes
+SET		Yes
+SETD5		Yes
+SIN3A		Yes
+SNX14		
+STAG2		Yes
+SYCP1		
+TRAF7		Yes
+TUBA1A		Yes
+U2AF2		Yes
+VEGFA		
+WAC		Yes
+WBP11		
+WDR45		Yes
+WDTC1		
+ZMIZ1		Yes

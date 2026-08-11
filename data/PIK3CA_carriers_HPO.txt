@@ -1,0 +1,9 @@
+HPO_term	Cohort	N	Prop
+Cardiomegaly	Combined	559	0.035742
+Macrocephaly	Combined	1483	0.094821
+Overgrowth	Combined	189	0.012084
+Any of the above	Combined	2051	0.131138
+Cardiomegaly	PIK3CA carriers	4	0.222222
+Macrocephaly	PIK3CA carriers	13	0.722222
+Overgrowth	PIK3CA carriers	3	0.166667
+Any of the above	PIK3CA carriers	14	0.777778

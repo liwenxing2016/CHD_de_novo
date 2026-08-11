@@ -1,0 +1,9 @@
+UniProt_ID	Entry_type	Gene_name	Feature_type	Start_pos	End_pos	Description
+P42336	UniProtKB reviewed (Swiss-Prot)	PIK3CA	Domain	16	105	PI3K-ABD
+P42336	UniProtKB reviewed (Swiss-Prot)	PIK3CA	Domain	187	289	PI3K-RBD
+P42336	UniProtKB reviewed (Swiss-Prot)	PIK3CA	Domain	330	487	C2 PI3K-type
+P42336	UniProtKB reviewed (Swiss-Prot)	PIK3CA	Domain	517	694	PIK helical
+P42336	UniProtKB reviewed (Swiss-Prot)	PIK3CA	Domain	765	1051	PI3K/PI4K catalytic
+P42336	UniProtKB reviewed (Swiss-Prot)	PIK3CA	Region	771	777	G-loop
+P42336	UniProtKB reviewed (Swiss-Prot)	PIK3CA	Region	912	920	Catalytic loop
+P42336	UniProtKB reviewed (Swiss-Prot)	PIK3CA	Region	931	957	Activation loop
