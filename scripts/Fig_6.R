@@ -35,7 +35,6 @@ estimated_PAR.bar_plot <- function(
     split_color = NULL,  # Color list of each group in the burden_analysis object
     shadow_color = NULL, # Color list of the shadow of each Group_name
     y_lim = NULL,        # Limit of the y-axis
-    correct_PAR = TRUE,  # Whether to correct the estimated PAR
     srt.x_label = 30,    # Rotation angle of x-axis labels
     show_metrics = TRUE, # Whether to show metrics in x-axis labels
     metrics_anno = NULL, # Annotation of metrics
@@ -52,9 +51,6 @@ estimated_PAR.bar_plot <- function(
         temp_result$Group_name <- factor(temp_result$Group_name, levels = group_list);
         temp_result$P.value <- as.numeric(temp_result$P.value);
         temp_result <- temp_result[order(temp_result$Group_name), ];
-        if (correct_PAR == TRUE) {
-            temp_result <- correct_burden_PAR(temp_result);
-        }
         if (i == 1) {
             result <- temp_result;
         } else {
