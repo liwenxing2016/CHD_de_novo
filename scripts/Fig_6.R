@@ -86,9 +86,6 @@ estimated_PAR.bar_plot <- function(
     x_lim <- c(0.5, Group_name.count + 0.5);
     if (is.null(y_lim)) {
         y_min <- min(result$Estimated.PAR);
-        if (correct_PAR == TRUE) {
-            y_min <- ifelse(y_min > 0, y_min, 0);
-        }
         y_max <- max(result$Estimated.PAR);
         y_lim <- c(y_min - (y_max - y_min) * 0.04, y_max + (y_max - y_min) * 0.04);
     }
@@ -140,20 +137,18 @@ estimated_PAR.bar_plot <- function(
                 y_bottom <- 0;
                 y_top <- result$Estimated.PAR[index];
                 rect(x_left, y_bottom, x_right, y_top, col=split_color[j]);
-                if (correct_PAR == FALSE) {
-                    # Draw confidence interval and significance
-                    x_text <- (x_left + x_right) / 2;
-                    bar_width <- x_gap * 0.2;
-                    y_uCI <- result$PAR.Upper_95CI[index];
-                    y_lCI <- result$PAR.Lower_95CI[index];
-                    lines(c(x_text, x_text), c(y_lCI, y_uCI));
-                    lines(c(x_text - bar_width, x_text + bar_width), c(y_uCI, y_uCI));
-                    lines(c(x_text - bar_width, x_text + bar_width), c(y_lCI, y_lCI));
-                    if (y_top > 0) {
-                        text(x_text, y_uCI - y_gap * 2, result$Significance[index], pos=3, xpd=TRUE);
-                    } else {
-                        text(x_text, y_lCI + y_gap, result$Significance[index], pos=1, xpd=TRUE);
-                    }
+                # Draw confidence interval and significance
+                x_text <- (x_left + x_right) / 2;
+                bar_width <- x_gap * 0.2;
+                y_uCI <- result$PAR.Upper_95CI[index];
+                y_lCI <- result$PAR.Lower_95CI[index];
+                lines(c(x_text, x_text), c(y_lCI, y_uCI));
+                lines(c(x_text - bar_width, x_text + bar_width), c(y_uCI, y_uCI));
+                lines(c(x_text - bar_width, x_text + bar_width), c(y_lCI, y_lCI));
+                if (y_top > 0) {
+                    text(x_text, y_uCI - y_gap * 2, result$Significance[index], pos=3, xpd=TRUE);
+                } else {
+                    text(x_text, y_lCI + y_gap, result$Significance[index], pos=1, xpd=TRUE);
                 }
             }
         }
@@ -223,27 +218,27 @@ subtype_list <- c("ASD", "AVC", "CTD", "D-TGA", "TOF", "LVO", "HLHS", "HTX", "Ot
 
 cohort_list <- c("Combined", "Clinical", "Research");
 filename <- "figures/Fig_6a.left.pdf";
-estimated_PAR.bar_plot(estimated_PAR[["Combined"]], split_list, split_label, cohort_list, split_color, shadow_color = NULL, 
-    y_lim = c(0, 0.108), correct_PAR = FALSE, srt.x_label = 30, show_metrics = FALSE, metrics_anno = NULL, 
+estimated_PAR.bar_plot(estimated_PAR[["Combined"]], split_list, split_label, cohort_list, split_color, 
+    shadow_color = NULL, y_lim = c(0, 0.108), srt.x_label = 30, show_metrics = FALSE, metrics_anno = NULL, 
     show_legend = TRUE, legend_pos.x = 0.08, height = 3, width = 3.5, filename = filename);
 
 cohort_list <- c("Isolated CHD", "Syndromic CHD");
 filename <- "figures/Fig_6a.middle.pdf";
-estimated_PAR.bar_plot(estimated_PAR[["Research"]], split_list, split_label, cohort_list, split_color, shadow_color = NULL, 
-    y_lim = c(0, 0.13), correct_PAR = FALSE, srt.x_label = 30, show_metrics = FALSE, metrics_anno = NULL, 
+estimated_PAR.bar_plot(estimated_PAR[["Research"]], split_list, split_label, cohort_list, split_color, 
+    shadow_color = NULL, y_lim = c(0, 0.13), srt.x_label = 30, show_metrics = FALSE, metrics_anno = NULL, 
     show_legend = FALSE, legend_pos.x = 0.1, height = 3, width = 3, filename = filename);
 
 cohort_list <- c("CHD + ECA only", "CHD + NDD only", "CHD + Both");
 filename <- "figures/Fig_6a.right.pdf";
-estimated_PAR.bar_plot(estimated_PAR[["Syndromic"]], split_list, split_label, cohort_list, split_color, shadow_color = NULL, 
-    y_lim = c(0, 0.25), correct_PAR = FALSE, srt.x_label = 30, show_metrics = FALSE, metrics_anno = NULL, 
+estimated_PAR.bar_plot(estimated_PAR[["Syndromic"]], split_list, split_label, cohort_list, split_color, 
+    shadow_color = NULL, y_lim = c(0, 0.25), srt.x_label = 30, show_metrics = FALSE, metrics_anno = NULL, 
     show_legend = FALSE, legend_pos.x = 0.08, height = 3, width = 3.5, filename = filename);
 
 # === Fig. 6b ===
 
 filename <- "figures/Fig_6b.pdf";
-estimated_PAR.bar_plot(estimated_PAR[["Subtype.gene"]], split_list, split_label, subtype_list, split_color, shadow_color = NULL, 
-    y_lim = c(-0.095, 0.2), correct_PAR = FALSE, srt.x_label = 0, show_metrics = FALSE, metrics_anno = NULL, 
+estimated_PAR.bar_plot(estimated_PAR[["Subtype.gene"]], split_list, split_label, subtype_list, split_color, 
+    shadow_color = NULL, y_lim = c(-0.095, 0.2), srt.x_label = 0, show_metrics = FALSE, metrics_anno = NULL, 
     show_legend = TRUE, legend_pos.x = 0.02, height = 3, width = 10, filename = filename);
 
 # === Fig. 6c ===
@@ -252,6 +247,6 @@ split_list <- c("D-mis", "LoF");
 split_color <- c("#17BECF", "#FF7F0E");
 
 filename <- "figures/Fig_6c.pdf";
-estimated_PAR.bar_plot(estimated_PAR[["Subtype.dnv"]], split_list, split_list, subtype_list, split_color, shadow_color = NULL, 
-    y_lim = c(-0.07, 0.2), correct_PAR = FALSE, srt.x_label = 0, show_metrics = FALSE, metrics_anno = NULL, 
+estimated_PAR.bar_plot(estimated_PAR[["Subtype.dnv"]], split_list, split_list, subtype_list, split_color, 
+    shadow_color = NULL, y_lim = c(-0.07, 0.2), srt.x_label = 0, show_metrics = FALSE, metrics_anno = NULL, 
     show_legend = TRUE, legend_pos.x = 0.02, height = 3, width = 10, filename = filename);
