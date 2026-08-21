@@ -41,16 +41,14 @@ The figure scripts are independent of one another and can be run in any order. O
 
 ## Figure scripts
 
-| Script | Output | Input data |
+| Script | Input data | Output |
 | --- | --- | --- |
-| `Fig_2.R` | `Fig_2.pdf` | `burden_overall.txt` |
-| `Fig_3.R` | `Fig_3a.pdf`, `Fig_3b.pdf`, `Fig_3c.pdf` | `relative_risk_shared_known_genes.txt`, `HPO_freq_clinical.txt`, `HPO_freq_research.txt`, `HPO_matrix_combined.rds`, `sample_subtype.rds` |
-| `Fig_4.R` | `Fig_4a.pdf`, `Fig_4b.pdf`, `Fig_4c.pdf`, `Fig_4d.putative_new_CHD_genes.pdf`, `Fig_4d.known_CHD_genes.pdf` | `gene_function_group.txt`, `burden_CHD_genes.txt`, `carriers_phenotype_similarity.txt`, `gene_subtype_ratio.txt` |
-| `Fig_5.R` | `Fig_5a.lollipop.pdf`, `Fig_5a.tracks.pdf`, `Fig_5b.pdf`, `Fig_5c.pdf` | `PIK3CA_lollipop.txt`, `PIK3CA_protein_domain.txt`, `PIK3CA_cancer_hotspots.txt`, `PIK3CA_NDD_sites.txt`, `PIK3CA_AF_vs_DP.txt`, `PIK3CA_carriers_HPO.txt` |
-| `Fig_6.R` | `Fig_6a.left.pdf`, `Fig_6a.middle.pdf`, `Fig_6a.right.pdf`, `Fig_6b.pdf`, `Fig_6c.pdf` | `Estimated_PAR.rds` |
-| `Fig_7.R` | `Fig_7a.pdf` to `Fig_7e.pdf` | `CHD_genes.txt`, `snRNA_expr_mean.txt`, `snRNA_enrichment.rds`, `snRNA_heatmap_dendrogram.rds`, `GOBP_isolated.txt`, `GOBP_syndromic.txt` |
-
-Some panels of the published figures were assembled from these outputs, and overlapping gene labels in Fig. 4c were adjusted manually, so the layout of a regenerated panel may differ slightly from the published version.
+| `Fig_2.R` | `burden_overall.txt` | `Fig_2.pdf` |
+| `Fig_3.R` | `relative_risk_shared_known_genes.txt`, `HPO_freq_clinical.txt`, `HPO_freq_research.txt`, `HPO_matrix_combined.rds`, `sample_subtype.rds` | `Fig_3a.pdf`, `Fig_3b.pdf`, `Fig_3c.pdf` |
+| `Fig_4.R` | `gene_function_group.txt`, `burden_CHD_genes.txt`, `carriers_phenotype_similarity.txt`, `gene_subtype_ratio.txt` | `Fig_4a.pdf`, `Fig_4b.pdf`, `Fig_4c.pdf`, `Fig_4d.putative_new_CHD_genes.pdf`, `Fig_4d.known_CHD_genes.pdf` |
+| `Fig_5.R` | `PIK3CA_lollipop.txt`, `PIK3CA_protein_domain.txt`, `PIK3CA_cancer_hotspots.txt`, `PIK3CA_NDD_sites.txt`, `PIK3CA_AF_vs_DP.txt`, `PIK3CA_carriers_HPO.txt` | `Fig_5a.lollipop.pdf`, `Fig_5a.tracks.pdf`, `Fig_5b.pdf`, `Fig_5c.pdf` |
+| `Fig_6.R` | `Estimated_PAR.rds` | `Fig_6a.left.pdf`, `Fig_6a.middle.pdf`, `Fig_6a.right.pdf`, `Fig_6b.pdf`, `Fig_6c.pdf` |
+| `Fig_7.R` | `CHD_genes.txt`, `snRNA_expr_mean.txt`, `snRNA_enrichment.rds`, `snRNA_heatmap_dendrogram.rds`, `GOBP_isolated.txt`, `GOBP_syndromic.txt` | `Fig_7a.pdf` to `Fig_7e.pdf` |
 
 ## Analysis scripts
 
