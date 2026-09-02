@@ -18,15 +18,15 @@ CHD_de_novo/
 
 ## Requirements
 
-R 4.x (tested with R 4.2 to 4.5).
+R 4.x (tested with R 4.2 to 4.5). The code has been tested on Windows 11 and Ubuntu 24.04.
 
 | Package | Source | Version |
 | --- | --- | --- |
-| `pheatmap` | CRAN | 1.0.13 |
-| `trackViewer` | Bioconductor | 1.44.0 |
-| `ComplexHeatmap` | Bioconductor | 2.24.1 |
-| `circlize` | CRAN | 0.4.17 |
-| `xgboost` | CRAN | 1.7.11.1 |
+| `xgboost` | [CRAN](https://cran.r-project.org/web/packages/xgboost/index.html) | 1.7.11.1 |
+| `pheatmap` | [CRAN](https://cran.r-project.org/web/packages/pheatmap/index.html) | 1.0.13 |
+| `trackViewer` | [Bioconductor](https://bioconductor.org/packages/release/bioc/html/trackViewer.html) | 1.44.0 |
+| `ComplexHeatmap` | [Bioconductor](https://bioconductor.org/packages/release/bioc/html/ComplexHeatmap.html) | 2.24.1 |
+| `grid` | Base R | 4.5.0 |
 
 ## Usage
 
